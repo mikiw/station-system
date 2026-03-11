@@ -1,0 +1,153 @@
+V "GNAT Lib v15"
+A -gnata
+P ZX
+
+RN
+RV SIMPLE_BARRIERS
+RV PURE_BARRIERS
+RV NO_DIRECT_BOOLEAN_OPERATORS
+RV NO_EXCEPTION_HANDLERS
+RV NO_EXCEPTION_PROPAGATION
+RV NO_EXCEPTIONS
+RV NO_IO
+RV NO_IMPLICIT_CONDITIONALS
+RV NO_PROTECTED_TYPES
+RV NO_STANDARD_STORAGE_POOLS
+RV NO_DEFAULT_INITIALIZATION
+RV NO_DYNAMIC_SIZED_OBJECTS
+RV NO_ELABORATION_CODE
+RV MAX_PROTECTED_ENTRIES=3
+
+U station_system%b	station_system.adb	056bb61d NE OO PK
+W ada%s			ada.ads			ada.ali
+Z ada.strings.text_buffers%s  a-sttebu.adb	a-sttebu.ali
+W ada.text_io%s		a-textio.adb		a-textio.ali
+Z system%s		system.ads		system.ali
+Z system.assertions%s	s-assert.adb		s-assert.ali
+Z system.concat_3%s	s-conca3.adb		s-conca3.ali
+Z system.concat_4%s	s-conca4.adb		s-conca4.ali
+Z system.concat_5%s	s-conca5.adb		s-conca5.ali
+Z system.img_int%s	s-imgint.ads		s-imgint.ali
+Z system.soft_links%s	s-soflin.adb		s-soflin.ali
+Z system.tasking.protected_objects%s  s-taprob.adb  s-taprob.ali
+Z system.tasking.protected_objects.entries%s  s-tpoben.adb  s-tpoben.ali
+Z system.tasking.protected_objects.operations%s  s-tpobop.adb  s-tpobop.ali
+
+U station_system%s	station_system.ads	568ceff0 EE OO PF PK
+Z ada.exceptions%s	a-except.adb		a-except.ali
+Z system%s		system.ads		system.ali
+Z system.finalization_primitives%s  s-finpri.adb  s-finpri.ali
+Z system.soft_links%s	s-soflin.adb		s-soflin.ali
+Z system.tasking%s	s-taskin.adb		s-taskin.ali
+Z system.tasking.protected_objects%s  s-taprob.adb  s-taprob.ali
+Z system.tasking.protected_objects.entries%s  s-tpoben.adb  s-tpoben.ali
+
+D ada.ads		20250419085653 76789da1 ada%s
+D a-assert.ads		20250419085653 ba465f5c ada.assertions%s
+D a-except.ads		20250419085653 e7970cd9 ada.exceptions%s
+D a-finali.ads		20250419085653 bf4f806b ada.finalization%s
+D a-ioexce.ads		20250419085653 40018c65 ada.io_exceptions%s
+D a-stream.ads		20250419085653 17477cbd ada.streams%s
+D a-string.ads		20250419085653 90ac6797 ada.strings%s
+D a-sttebu.ads		20250419085653 f1ad67a2 ada.strings.text_buffers%s
+D a-stuten.ads		20250419085653 c6ced0ae ada.strings.utf_encoding%s
+D a-tags.ads		20250419085653 fbca0ad5 ada.tags%s
+D a-textio.ads		20250419085653 34ef47de ada.text_io%s
+D a-unccon.ads		20250419085653 0e9b276f ada.unchecked_conversion%s
+D interfac.ads		20250419085653 9111f9c1 interfaces%s
+D i-c.ads		20250419085653 e94c966a interfaces.c%s
+D i-cstrea.ads		20250419085653 ffd01b9d interfaces.c_streams%s
+D station_system.ads	20260311130516 568ceff0 station_system%s
+D station_system.adb	20260311130528 67081e33 station_system%b
+D system.ads		20250419085653 70765b54 system%s
+D s-atacco.ads		20250419085653 5868e3ba system.address_to_access_conversions%s
+D s-assert.ads		20250419085653 9c4520c7 system.assertions%s
+D s-conca3.ads		20250419085653 8a7a19a2 system.concat_3%s
+D s-conca4.ads		20250419085653 33f85f3e system.concat_4%s
+D s-conca5.ads		20250419085653 4099d1db system.concat_5%s
+D s-crtl.ads		20250419085653 beb39b9e system.crtl%s
+D s-exctab.ads		20250419085653 91bef6ef system.exception_table%s
+D s-ficobl.ads		20250419085653 dc5161d4 system.file_control_block%s
+D s-finpri.ads		20250419085653 5970d55a system.finalization_primitives%s
+D s-finroo.ads		20250419085653 0a7c3ed4 system.finalization_root%s
+D s-imagei.ads		20250419085653 5e131ce0 system.image_i%s
+D s-imgint.ads		20250419085653 67e4edfb system.img_int%s
+D s-multip.ads		20250419085653 38ac9f73 system.multiprocessors%s
+D s-oscons.ads		20250522142959 16132a6a system.os_constants%s
+D s-osinte.ads		20250419085653 76797b0c system.os_interface%s
+D s-oslock.ads		20250419085653 13fa6b78 system.os_locks%s
+D s-parame.ads		20250419085653 3597fc11 system.parameters%s
+D s-putima.ads		20250419085653 17291fe4 system.put_images%s
+D s-secsta.ads		20250419085653 578279f5 system.secondary_stack%s
+D s-soflin.ads		20250419085653 5d88fdea system.soft_links%s
+D s-stache.ads		20250419085653 0b81c1fe system.stack_checking%s
+D s-stausa.ads		20250419085653 5be75682 system.stack_usage%s
+D s-stalib.ads		20250419085653 1c9580f6 system.standard_library%s
+D s-stoele.ads		20250419085653 ccded4e8 system.storage_elements%s
+D s-tasinf.ads		20250419085653 801abd01 system.task_info%s
+D s-taspri.ads		20250419085653 1e109e82 system.task_primitives%s
+D s-taskin.ads		20250419085653 38289021 system.tasking%s
+D s-taprob.ads		20250419085653 acd6094d system.tasking.protected_objects%s
+D s-tpoben.ads		20250419085653 60ad3dae system.tasking.protected_objects.entries%s
+D s-tpobop.ads		20250419085653 5f548bb3 system.tasking.protected_objects.operations%s
+D s-traent.ads		20250419085653 c81cbf8c system.traceback_entries%s
+D s-unstyp.ads		20250419085653 fa2a7f59 system.unsigned_types%s
+D s-valspe.ads		20250419085653 f810d31c system.val_spec%s
+D s-vaispe.ads		20250419085653 8280550e system.value_i_spec%s
+D s-vauspe.ads		20250419085653 89269ba5 system.value_u_spec%s
+D s-vs_int.ads		20250419085653 06b6b724 system.vs_int%s
+D s-vs_uns.ads		20250419085653 e7f47a27 system.vs_uns%s
+D s-wchcon.ads		20250419085653 d9032363 system.wch_con%s
+G a e
+G c Z s b [request_entry station_system__station_monitor 16 13 none]
+G c Z s b [clear_switch station_system__station_monitor 21 17 none]
+G c Z s b [leave_track station_system__station_monitor 26 17 none]
+G c Z s b [is_switch_busy station_system__station_monitor 29 16 none]
+G c Z s b [is_track_occupied station_system__station_monitor 30 16 none]
+G c Z s b [station_monitor__clear_switchN station_system 21 7 none]
+G c Z s b [station_monitor__clear_switchP station_system 21 7 none]
+G c Z s b [station_monitor__leave_trackN station_system 26 7 none]
+G c Z s b [station_monitor__leave_trackP station_system 26 7 none]
+G c Z s b [station_monitor__is_switch_busyN station_system 29 7 none]
+G c Z s b [station_monitor__is_switch_busyP station_system 29 7 none]
+G c Z s b [station_monitor__is_track_occupiedN station_system 30 7 none]
+G c Z s b [station_monitor__is_track_occupiedP station_system 30 7 none]
+G c Z s s [F8sIP station_system 12 4 none]
+G c Z s s [Ttrack_occupied_arrayBIP station_system 9 4 none]
+G c Z s s [station_monitorVDI station_system 12 4 none]
+G c Z s s [station_monitorVDF station_system 12 4 none]
+G c Z s s [station_monitorVIP station_system 12 4 none]
+G c Z s s [P4sIP station_system 16 7 none]
+X 1 ada.ads
+18K9*Ada 22e8 17|1r6 1r23
+X 11 a-textio.ads
+58K13*Text_IO 785e16 17|1w10 1r27
+565U14*Put_Line 17|24s10 31s10 39s10
+X 16 station_system.ads
+1K9*Station_System 40l5 40e19 17|3b14 45l5 45t19
+5I9*Track_ID<short_short_integer> 9r40 16r28 26r41 30r46 17|13r46 19r41 24r53
+. 35r41 39r107
+6I12*Train_ID_Type{integer} 16r53 21r45 26r65 17|19r66 24r93 27r45 31r42
+. 35r65 39r45
+9A9*Track_Occupied_Array(boolean)<5I9> 33r24
+12W19*Station_Monitor 33E7 35l8 35e23 38r14 17|5b19 43l8 43t23
+16Y13 Request_Entry 16>39 17|19b13 25l11 25t24
+16i39 Train_Id{6I12} 17|24r114
+21U17 Clear_Switch 21>31 17|27b17 33l11 33t23
+21i31 Train_Id{6I12} 17|27b31 31r63
+26U17 Leave_Track 26>30 26>51 17|35b17 41l11 41t22
+26i30 Track{5I9} 17|35b30 37r41 38r26 39r123 40r45
+26i51 Train_Id{6I12} 17|35b51 39r66
+29V16 Is_Switch_Busy{boolean} 17|8b16 11l11 11t25
+30V16 Is_Track_Occupied{boolean} 30>35 17|13b16 16l11 16t28
+30i35 Track{5I9} 17|13b35 15r33
+33a7 Track_Occupied{9A9} 17|15r17 20r18 23r10 37r25 38r10 40r29
+34b7 Switch_Busy{boolean} 17|10r17 20r49 22r10 29r25 30r10 32r29
+38w4*Station{12W19}
+X 17 station_system.adb
+19i32 Track
+19i52 Train_Id{16|6I12}
+X 40 s-stausa.ads
+207U14*Initialize 208i<c,__gnat_stack_usage_initialize>22
+272U14*Output_Results 276i<c,__gnat_stack_usage_output_results>22
+
